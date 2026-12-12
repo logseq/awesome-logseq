@@ -92,6 +92,7 @@ These are integrations that are officially supported by the third party:
 - [Omnivore](https://github.com/omnivore-app/logseq-omnivore) - Provides Logseq plugin to fetch
   Omnivore articles and highlights
 - [NeuraCache](https://neuracache.com/) - Mobile app that provides additional flashcard and spaced repetition functionality on Logseq graphs
+- [Sumi](https://sumi.mikaili.io/logseq-iphone/) - Native iPhone, iPad and Mac outliner that opens a Logseq Markdown graph in place (iCloud Drive or any folder), no import. Paid app with a free trial
 - [五彩](https://github.com/makediff/logseq-wucai-official-plugin) - Provides Logseq plugin to export WuCai highlights to Logseq
 
 ## 📚 Guides and How-tos
