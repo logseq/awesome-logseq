@@ -62,6 +62,7 @@ See <https://xyhp915.github.io/logseq-marketplace-table/> and filter to `Themes`
 - [logseq-plugin-lock](https://github.com/vipzhicheng/logseq-plugin-lock) By vipzhicheng - Lock block with your password, and only can unlock with your password
 - [logseq-plugin-comment-block](https://github.com/vipzhicheng/logseq-plugin-comment-block) By vipzhicheng - An automatic block comment history workflow
 - [Highlighters for Logseq Plugin](https://github.com/DenaroCF/Highlighters-for-Logseq) By DenaroCF - Add more colors for highlight in Logseq using slash commands
+- [Recall Vault Daily Review](https://github.com/qordjr2037-ctrl/logseq-recall-vault-daily-review) By qordjr2037-ctrl - Offline SM-2 spaced-repetition daily review of your `^^highlights^^` and `highlights/*` pages without writing flashcards
 - [tools and plugins for logseq](https://github.com/cannibalox/logtools) By cannibalox
 - [Eisenhover matrix for Logseq](https://discuss.logseq.com/t/css-template-eisenhower-matrix/526) By cannibalox
 - [custom columns/cards view (kanban)](https://discuss.logseq.com/t/css-mod-custom-columns-cards-view-kanban/228) By cannibalox
