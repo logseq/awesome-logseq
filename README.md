@@ -66,6 +66,7 @@ See <https://xyhp915.github.io/logseq-marketplace-table/> and filter to `Themes`
 - [Eisenhover matrix for Logseq](https://discuss.logseq.com/t/css-template-eisenhower-matrix/526) By cannibalox
 - [custom columns/cards view (kanban)](https://discuss.logseq.com/t/css-mod-custom-columns-cards-view-kanban/228) By cannibalox
 - [Table of Contents for pages](https://github.com/mschmidtkorth/logseq-msk-toc) By mschmidtkorth - See all of your headings for the current page and quickly navigate
+- [PPT Outline](https://github.com/dunwar/logseq-ppt-outline) By dunwar - Turn the current page into a plain-text slide outline (headings become slides, blocks become bullets)
 - [logseq-plugin-link-prerview](https://github.com/pengx17/logseq-plugin-link-preview) by pengx17 - add external link preview using OpenGraph metadata
 - [logseq-plugin-tabs](https://github.com/pengx17/logseq-plugin-tabs) by pengx17 - A Logseq plugin which lets you open pages in tabs like working in the browser
 - [logseq-plugin-markdown-table](https://github.com/haydenull/logseq-plugin-markdown-table) by haydenull - Logseq markdown table editor
